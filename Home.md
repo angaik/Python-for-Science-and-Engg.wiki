@@ -1,3 +1,3 @@
 **Welcome to the Python-Practice wiki!**
 
-This repository is made for all aspiring coders wanting to master Python for scientific & engineering calculations and applications. Feel free to fork, clone, and place pull requests. 😄 
+This repository is made for all aspiring coders wanting to master Python for scientific & engineering calculations and applications. Feel free to fork, clone, and place pull requests.<br><br>Most importantly, have fun! 😄
